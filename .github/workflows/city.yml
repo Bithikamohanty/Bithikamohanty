@@ -18,17 +18,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - name: Get the fonts on the first run
+      - name: Get the fonts if they are missing
         run: |
-          [ -f city/fonts/text.woff2 ] && exit 0
-          mkdir -p city/fonts
+          [ -f city/fonts/neon.woff2 ] && exit 0
+          rm -rf city/fonts && mkdir -p city/fonts
           cd "$(mktemp -d)"
-          npm install --silent @fontsource/barlow@5 @fontsource/big-shoulders-display@5
+          npm install --silent @fontsource/tilt-neon@5 @fontsource/outfit@5
           cd node_modules/@fontsource
-          cp barlow/files/barlow-latin-500-normal.woff2 "$GITHUB_WORKSPACE/city/fonts/text.woff2"
-          cp barlow/LICENSE "$GITHUB_WORKSPACE/city/fonts/OFL-Barlow.txt"
-          cp big-shoulders-display/files/big-shoulders-display-latin-800-normal.woff2 "$GITHUB_WORKSPACE/city/fonts/display.woff2"
-          cp big-shoulders-display/LICENSE "$GITHUB_WORKSPACE/city/fonts/OFL-BigShoulders.txt"
+          cp outfit/files/outfit-latin-400-normal.woff2 "$GITHUB_WORKSPACE/city/fonts/body.woff2"
+          cp outfit/LICENSE "$GITHUB_WORKSPACE/city/fonts/OFL-Outfit.txt"
+          cp tilt-neon/files/tilt-neon-latin-400-normal.woff2 "$GITHUB_WORKSPACE/city/fonts/neon.woff2"
+          cp tilt-neon/LICENSE "$GITHUB_WORKSPACE/city/fonts/OFL-TiltNeon.txt"
       - run: python3 city/build.py
         env:
           GITHUB_TOKEN: ${{ github.token }}
