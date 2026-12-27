@@ -2,29 +2,23 @@
   "user": "Bithikamohanty",
   "name": "Bithika Mohanty",
   "tagline": ["I build machine learning and data projects,", "then measure how well they work."],
-  "projects": [
-    {
-      "file": "market", "title": "Market Microstructure Simulator", "accent": 0,
-      "text": ["Python and C++ order book, matching", "engine and market-making strategies."],
-      "chart": {"type": "bars", "label": "Maximum drawdown, lower is better", "max": 72.3,
-        "rows": [["Fixed spread", 72.3, "$72.3"], ["Avellaneda\u2013Stoikov", 12.7, "$12.7"]]}
-    },
-    {
-      "file": "earth", "title": "Earth & Space Explorer", "accent": 1,
-      "text": ["Four live web apps on public NASA data:", "asteroids, wildfires, warming and pictures."],
-      "chart": {"type": "orbit"}
-    },
-    {
-      "file": "news", "title": "Fake News Detection", "accent": 2,
-      "text": ["Classifiers on three public datasets, with", "LIME and SHAP explaining each prediction."],
-      "chart": {"type": "bars", "label": "Accuracy on the WELFake test set", "max": 100,
-        "rows": [["SVM", 95.2, "95.2%"], ["Naive Bayes", 84.6, "84.6%"]]}
-    },
-    {
-      "file": "clinical", "title": "Clinical RAG", "accent": 3,
-      "text": ["In progress: answers to clinical questions,", "grounded in published research."],
-      "chart": {"type": "bars", "label": "Keyword baseline finds the right passage", "max": 100,
-        "rows": [["Ranked first", 93.8, "93.8%"], ["In the top three", 97.4, "97.4%"]]}
-    }
+  "posters": [
+    {"art": "market", "title": "Market Simulator", "color": "#ff9ec4",
+      "text": "Python and C++ order book and trading engine", "result": "82% smaller drawdowns than a basic strategy"},
+    {"art": "earth", "title": "Earth & Space Explorer", "color": "#8fe3ff",
+      "text": "Four live web apps on public NASA data", "result": "Asteroids, wildfires, warming, space pictures"},
+    {"art": "news", "title": "Fake News Detection", "color": "#ffc48a",
+      "text": "Text classifiers explained with LIME and SHAP", "result": "95.2% accurate on the WELFake test set"},
+    {"art": "clinical", "title": "Clinical RAG", "color": "#c5b3ff",
+      "text": "In progress: clinical answers with evidence", "result": "Baseline ranks the right passage first 93.8%"},
+    {"art": "canopy", "title": "C.A.N.O.P.Y.", "color": "#a5f0b8",
+      "text": "Finds where cities should plant trees", "result": "NASA Space Apps Challenge 2025, Dublin"},
+    {"art": "rain", "title": "Environmental Pipeline", "color": "#9fc4ff",
+      "text": "Weather, Irish rainfall and emissions data", "result": "PostgreSQL and MongoDB, run with Docker"}
+  ],
+  "train": [
+    ["Languages", ["Python", "SQL", "C", "C++"]],
+    ["Data and ML", ["pandas", "NumPy", "scikit-learn", "Jupyter"]],
+    ["Engineering", ["PostgreSQL", "MongoDB", "Docker", "Git"]]
   ]
 }
